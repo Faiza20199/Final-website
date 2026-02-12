@@ -1,0 +1,264 @@
+/* ===== Body ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f9ff;
+    margin: 0;
+  }
+  
+  /* ===== Navbar ===== */
+  .navbar {
+    background-color: #d32f2f; /* deep red */
+  }
+  .navbar .nav-link {
+    color: white !important;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+  .navbar .nav-link:hover {
+    color: #ffc107 !important; /* golden highlight */
+  }
+  
+  /* ===== Hero Section ===== */
+  .hero {
+    background: linear-gradient(to right, #d32f2f, #f44336); /* red gradient */
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+  }
+  .hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+  .hero p {
+    font-size: 1.2rem;
+  }
+
+  /* About Image */
+.about-img {
+  height: 380px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: 0.4s ease;
+}
+
+/* Hover Effect */
+.about-img:hover {
+  transform: scale(1.03);
+}
+
+/* Hospital Red */
+.text-danger {
+  color: #d32f2f !important;
+}
+
+/* Smooth Fade Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile Fix */
+@media (max-width: 991px) {
+  .about-img {
+    height: auto;
+  }
+}
+
+  
+  /* ===== Symptom Checker ===== */
+  .card {
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s ease;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  }
+  .form-check-label {
+    font-weight: 500;
+  }
+  
+  /* Doctor Cards */
+.doctor-card {
+  border-radius: 15px;
+  transition: 0.4s ease;
+  background: #ffffff;
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.doctor-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 4px solid #d32f2f;
+}
+
+.text-danger {
+  color: #d32f2f !important;
+}
+
+.btn-danger {
+  background-color: #d32f2f;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #b71c1c;
+}
+
+  
+  /* ===== Buttons ===== */
+  .btn-primary {
+    background-color: #d32f2f;
+    border-color: #d32f2f;
+    transition: 0.3s;
+  }
+  .btn-primary:hover {
+    background-color: #b71c1c;
+    border-color: #b71c1c;
+  }
+  .btn-outline-primary {
+    color: #d32f2f;
+    border-color: #d32f2f;
+  }
+  .btn-outline-primary:hover {
+    background-color: #d32f2f;
+    color: white;
+  }
+  
+  /* ===== Chat Box ===== */
+  .chat-box {
+    height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+  }
+  
+  /* ===== Appointment Form ===== */
+  #appointmentForm input, 
+  #appointmentForm select {
+    border-radius: 10px;
+  }
+  #appointmentForm button {
+    border-radius: 50px;
+    padding: 10px 30px;
+  }
+  
+  
+/* -----------------------------
+Services Section
+----------------------------- */
+#servicesTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Service Card Container */
+.service-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+
+/* Hover Effect */
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Images */
+.service-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin: 0 auto 10px auto;
+}
+
+/* Card Titles */
+.service-card h6 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Card Description */
+.service-card p {
+  font-size: 0.85rem;
+  color: #6c757d; /* Bootstrap muted color */
+  margin-top: 5px;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.btn {
+  border-radius: 8px;
+}
+.card {
+  border-radius: 15px;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+footer {
+  background-color: #212121;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer i {
+  margin-right: 8px;
+  color: #ffc107; /* gold icon color */
+}
+  /* ===== Alerts ===== */
+  .alert-info {
+    background-color: #e1f5fe;
+    color: #0277bd;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  
+  /* ===== Responsive ===== */
+  @media (max-width: 991px) {
+    .navbar form {
+      margin-top: 10px;
+    }
+    .hero h1 {
+      font-size: 2rem;
+    }
+    .hero p {
+      font-size: 1rem;
+    }
+  }
+  
